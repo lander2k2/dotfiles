@@ -1,0 +1,66 @@
+[default]
+region = us-east-2
+output = json
+cli_pager =
+[profile threeport-admin]
+region = us-east-1
+output = json
+cli_pager =
+[melt]
+region = us-east-1
+output = json
+cli_pager =
+
+[sso-session qleet-sso]
+sso_start_url = https://d-9a670a1453.awsapps.com/start#
+sso_region = us-east-2
+sso_registration_scopes = sso:account:access
+
+[profile qleet-admin]
+sso_session = qleet-sso
+sso_account_id = 575822346426
+sso_role_name = AdministratorAccess
+region = us-east-1
+output = json
+[profile qleet-threeport-remote-0]
+source_profile = qleet-admin
+role_arn = arn:aws:iam::575822346426:role/resource-manager-threeport-remote-0
+[profile qleet-threeport-remote-1]
+source_profile = qleet-admin
+role_arn = arn:aws:iam::575822346426:role/resource-manager-threeport-remote-1
+[profile qleet-threeport-demo]
+source_profile = qleet-admin
+role_arn = arn:aws:iam::575822346426:role/resource-manager-threeport-demo
+[profile qleet-threeport-demo-0]
+source_profile = qleet-admin
+role_arn = arn:aws:iam::575822346426:role/resource-manager-threeport-demo-0
+[profile qleet-threeport-test]
+source_profile = qleet-admin
+role_arn = arn:aws:iam::575822346426:role/resource-manager-threeport-test
+[profile qleet-threeport-dev]
+source_profile = qleet-admin
+role_arn = arn:aws:iam::575822346426:role/resource-manager-threeport-dev
+[profile remote-dev]
+source_profile = qleet-admin
+role_arn = arn:aws:iam::575822346426:role/cluster-role-remote-dev
+
+[profile qleet-dev-admin]
+sso_session = qleet-sso
+sso_account_id = 002208782331
+sso_role_name = AdministratorAccess
+region = us-east-1
+output = json
+[profile qleet-threeport-dev-0]
+source_profile = qleet-dev-admin
+role_arn = arn:aws:iam::002208782331:role/resource-manager-threeport-dev-0
+
+[profile qleet-prod-admin]
+sso_session = qleet-sso
+sso_account_id = 983530947477
+sso_role_name = AdministratorAccess
+region = us-east-1
+output = json
+[profile qleet-threeport-prod-0]
+source_profile = qleet-prod-admin
+role_arn = arn:aws:iam::983530947477:role/resource-manager-threeport-prod-0
+

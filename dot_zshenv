@@ -1,0 +1,15 @@
+export PATH=$PATH:/usr/local/kubebuilder/bin:$HOME/go/bin:/usr/local/go/bin:$HOME/.krew/bin:$HOME/.local/bin:/Users/lander2k2/Library/Python/3.9/bin:$HOME/.threeport/bin
+
+export EDITOR=vim
+
+export WORKON_HOME=$HOME/.virtualenvs
+export PROJECT_HOME=$HOME/Projects
+export VIRTUALENVWRAPPER_PYTHON='/usr/bin/python3'
+
+export ZSH="/Users/$USER/.oh-my-zsh"
+
+export XDG_CONFIG_HOME=$HOME/.config
+
+export GOPRIVATE=github.com/qleet/*,github.com/threeport/*
+export GOPATH=/Users/lander2k2/go
+
